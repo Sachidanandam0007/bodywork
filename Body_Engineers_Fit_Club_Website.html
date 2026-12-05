@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Body Engineers Fit Club — Thudiyalur–Saravanampatti Road, Coimbatore</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bk:#0b0b0b;--bk2:#151515;--bk3:#1f1f1f;--wh:#f2f2ef;--mut:#9a9a96;--line:#2a2a2a;--acc:#e8ff3a;--red:#ff5a4f;--grn:#3ddc84}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bk);color:var(--wh);font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.disp{font-family:Anton,Impact,"Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.5px;line-height:.95;font-weight:400}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+img.bw{filter:grayscale(1) contrast(1.12) brightness(.9);object-fit:cover;width:100%;height:100%;display:block;background:#222}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--wh);color:var(--bk);border:0;padding:15px 26px;font-weight:700;font-size:14px;
+     letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{background:var(--acc);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--wh);border:1.5px solid var(--wh)}
+.btn.ghost:hover{background:var(--wh);color:var(--bk)}
+.label{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--mut);font-weight:600}
+/* nav */
+nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .25s;border-bottom:1px solid transparent}
+nav.solid{background:rgba(11,11,11,.94);backdrop-filter:blur(8px);border-bottom-color:var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo .mark{width:42px;height:42px;border:2px solid var(--wh);display:flex;align-items:center;justify-content:center;font-family:Anton,Impact;font-size:19px}
+.logo .txt{font-family:Anton,Impact;font-size:17px;line-height:1;text-transform:uppercase;letter-spacing:1px}
+.logo .txt small{display:block;font-family:Inter;font-size:10px;letter-spacing:2.5px;color:var(--mut);margin-top:4px}
+.links{display:flex;gap:30px;align-items:center}
+.links a{text-decoration:none;font-size:13px;letter-spacing:2px;text-transform:uppercase;font-weight:600;opacity:.85}
+.links a:hover{opacity:1;color:var(--acc)}
+.burger{display:none;background:none;border:0;color:var(--wh);font-size:14px;letter-spacing:2px;font-weight:700;cursor:pointer}
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;overflow:hidden}
+.hero .bg{position:absolute;inset:0}
+.hero .bg img{transform:scale(1.06);animation:slowzoom 18s ease-out forwards}
+@keyframes slowzoom{to{transform:scale(1)}}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,11,.35) 0%,rgba(11,11,11,.25) 40%,rgba(11,11,11,.95) 100%)}
+.hero .wrap{position:relative;padding-bottom:70px;padding-top:140px;width:100%}
+.hero h1{font-size:clamp(58px,11vw,168px)}
+.hero h1 span{display:block}
+.hero h1 .o{-webkit-text-stroke:2px var(--wh);color:transparent}
+.hero p{max-width:520px;margin:22px 0 30px;color:#cfcfca;font-size:18px}
+.hero .row{display:flex;gap:14px;flex-wrap:wrap}
+.ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:16px 0;background:var(--bk)}
+.ticker div{display:inline-block;animation:tick 28s linear infinite}
+.ticker span{font-family:Anton,Impact;font-size:26px;text-transform:uppercase;margin:0 26px;letter-spacing:1px}
+.ticker span.o{-webkit-text-stroke:1px var(--wh);color:transparent}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+section{padding:110px 0}
+.shead{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:50px;flex-wrap:wrap}
+.shead h2{font-size:clamp(46px,7vw,96px)}
+.shead p{max-width:440px;color:var(--mut)}
+/* programs */
+.progs{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--line);border:1px solid var(--line)}
+.prog{background:var(--bk);padding:34px 30px 30px;min-height:250px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;cursor:pointer;transition:background .2s}
+.prog:hover{background:var(--bk2)}
+.prog .n{font-size:12px;color:var(--mut);letter-spacing:2px}
+.prog h3{font-size:40px;margin:16px 0 10px}
+.prog p{color:var(--mut);font-size:14.5px}
+.prog .more{margin-top:18px;font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:700}
+.prog .more::after{content:" →";transition:margin .2s}
+.prog:hover .more::after{margin-left:6px}
+/* facilities */
+.facs{display:grid;grid-template-columns:repeat(5,1fr);gap:2px;background:var(--line);border:1px solid var(--line)}
+.facs div{background:var(--bk);padding:26px 20px;display:flex;flex-direction:column;gap:12px;transition:background .2s}
+.facs div:hover{background:var(--bk2)}
+.facs i{font-style:normal;font-size:26px;filter:grayscale(1)}
+.facs b{font-size:14px;letter-spacing:1.5px;text-transform:uppercase}
+.rating{display:inline-block;margin:-8px 0 28px;font-size:13px;letter-spacing:1px;text-decoration:none;border:1px solid #555;padding:8px 14px;color:#ddd}
+.rating b{color:var(--acc)}
+.phgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;background:#fff;border:1px solid #e2e2de;padding:16px}
+.phgrid div{display:flex;flex-direction:column;gap:6px;font-size:12px;font-weight:700;color:#555}
+.phgrid img{width:100%;aspect-ratio:4/3;object-fit:cover;filter:grayscale(1);background:#ddd}
+.phgrid label{background:#111;color:#fff;text-align:center;padding:7px;cursor:pointer;font-size:12px}
+.phgrid input{display:none}
+/* trial */
+.trial{display:grid;grid-template-columns:1.05fr 1fr;gap:60px;align-items:center}
+.trial h2{font-size:clamp(46px,6.5vw,90px);margin-bottom:22px}
+.trial ul{list-style:none;margin:24px 0 32px}
+.trial li{padding:13px 0;border-bottom:1px solid var(--line);display:flex;gap:14px;align-items:baseline}
+.trial li b{font-family:Anton,Impact;font-weight:400;font-size:20px;color:var(--acc);min-width:30px}
+.imgs4{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.imgs4 div{aspect-ratio:3/4;overflow:hidden}
+.imgs4 div:nth-child(2){margin-top:40px}.imgs4 div:nth-child(4){margin-top:-40px}
+.divider{height:62vh;min-height:360px;overflow:hidden;position:relative}
+.divider .cap{position:absolute;left:0;right:0;bottom:30px}
+.divider .cap .disp{font-size:clamp(40px,7vw,110px);-webkit-text-stroke:1.5px var(--wh);color:transparent}
+/* pricing */
+.plans{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.plan{border:1px solid var(--line);padding:30px 26px;position:relative;transition:border-color .2s,transform .2s}
+.plan:hover{border-color:var(--wh);transform:translateY(-4px)}
+.plan.hot{background:var(--wh);color:var(--bk)}
+.plan.hot .mutd{color:#555}
+.plan .tag{position:absolute;top:-12px;left:26px;background:var(--acc);color:var(--bk);font-size:11px;font-weight:800;letter-spacing:1.5px;padding:4px 10px;text-transform:uppercase}
+.plan h3{font-size:30px}
+.plan .price{font-family:Anton,Impact;font-size:54px;margin:18px 0 2px}
+.plan .mutd{color:var(--mut);font-size:13.5px}
+.plan ul{list-style:none;margin:20px 0 24px;font-size:14px}
+.plan li{padding:6px 0}
+.plan li::before{content:"— ";color:var(--mut)}
+.plan .btn{width:100%;justify-content:center}
+.plan.hot .btn{background:var(--bk);color:var(--wh)}
+.plan.hot .btn:hover{background:var(--acc);color:var(--bk)}
+.note{color:var(--mut);font-size:13px;margin-top:18px}
+/* refer */
+.refer{background:var(--acc);color:var(--bk)}
+.refer .grid{display:grid;grid-template-columns:1.2fr 1fr;gap:50px;align-items:center}
+.refer h2{font-size:clamp(46px,7vw,100px)}
+.refer p{font-size:17px;margin:18px 0 26px;max-width:520px}
+.refer .btn{background:var(--bk);color:var(--wh)}
+.refer .btn:hover{background:var(--wh);color:var(--bk)}
+.steps{display:grid;gap:12px}
+.step{border:2px solid var(--bk);padding:18px 20px;display:flex;gap:18px;align-items:center;font-weight:600}
+.step b{font-family:Anton,Impact;font-size:34px;font-weight:400}
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about .img{aspect-ratio:4/5;overflow:hidden}
+.about h2{font-size:clamp(46px,6vw,84px);margin-bottom:20px}
+.about p{color:#c9c9c4;margin-bottom:16px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:30px;border-top:1px solid var(--line)}
+.stats div{padding:20px 0}
+.stats b{font-family:Anton,Impact;font-weight:400;font-size:44px;display:block}
+.stats span{font-size:12px;letter-spacing:2px;color:var(--mut);text-transform:uppercase}
+/* faq */
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::after{content:"+";font-size:24px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--mut);margin-top:12px}
+.contact{border:1px solid var(--line);padding:34px}
+.contact h3{font-size:44px;margin-bottom:18px}
+.contact .row{padding:12px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;font-size:15px}
+.contact .row span:first-child{color:var(--mut);font-size:12px;letter-spacing:2px;text-transform:uppercase}
+.contact .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+footer{border-top:1px solid var(--line);padding:60px 0 30px}
+footer .big{font-size:clamp(46px,10vw,150px);-webkit-text-stroke:1.5px #444;color:transparent;margin-bottom:40px}
+footer .cols{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;color:var(--mut);font-size:14px}
+footer .cols a{text-decoration:none}
+footer .cols a:hover{color:var(--wh)}
+.credit{color:#555;font-size:11.5px;margin-top:30px}
+/* reveal */
+.rv{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+
+/* ============ CHAT BOT ============ */
+#botBtn{position:fixed;right:22px;bottom:22px;z-index:80;background:var(--acc);color:var(--bk);border:0;height:60px;padding:0 24px 0 20px;border-radius:30px;
+        font-weight:800;font-size:14px;letter-spacing:1px;text-transform:uppercase;cursor:pointer;display:flex;align-items:center;gap:10px;box-shadow:0 8px 30px rgba(0,0,0,.5)}
+#botBtn .dot{width:10px;height:10px;border-radius:50%;background:var(--bk);animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+#bot{position:fixed;right:22px;bottom:94px;width:390px;height:min(640px,calc(100vh - 120px));z-index:90;background:var(--bk2);border:1px solid #333;
+     display:none;flex-direction:column;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+#bot.open{display:flex}
+.bhead{display:flex;align-items:center;gap:12px;padding:14px 16px;border-bottom:1px solid #333;background:var(--bk)}
+.bhead .mark{width:38px;height:38px;border:2px solid var(--wh);display:flex;align-items:center;justify-content:center;font-family:Anton,Impact;font-size:16px}
+.bhead .t{flex:1;line-height:1.2}
+.bhead .t b{font-size:14px;display:block}
+.bhead .t span{font-size:12px;color:var(--grn)}
+.bhead button{background:none;border:1px solid #444;color:var(--wh);padding:5px 9px;font-size:12px;cursor:pointer}
+#msgs{flex:1;overflow-y:auto;padding:16px 14px;display:flex;flex-direction:column;gap:8px}
+.m{max-width:86%;padding:10px 13px;font-size:14.2px;line-height:1.45;white-space:pre-wrap;word-wrap:break-word;animation:pop .2s}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.m.b{background:var(--bk3);border:1px solid #2c2c2c;align-self:flex-start}
+.m.u{background:var(--wh);color:var(--bk);align-self:flex-end;font-weight:500}
+.m a{color:var(--acc)}
+.m.u a{color:var(--bk)}
+.card{align-self:flex-start;width:88%;border:1px solid #333;background:var(--bk);animation:pop .2s}
+.card .ch{background:var(--wh);color:var(--bk);padding:9px 13px;font-weight:800;font-size:12.5px;letter-spacing:1.5px;text-transform:uppercase}
+.card table{width:100%;border-collapse:collapse;font-size:13.5px}
+.card td{padding:8px 13px;border-bottom:1px solid #262626;vertical-align:top}
+.card td:last-child{text-align:right;font-weight:700}
+.card td.l{text-align:left;font-weight:400;color:#ddd}
+.card .cf{padding:8px 13px;font-size:11.5px;color:var(--mut)}
+.card img{width:100%;display:block}
+.typing{align-self:flex-start;background:var(--bk3);border:1px solid #2c2c2c;padding:12px 14px;display:flex;gap:4px}
+.typing i{width:7px;height:7px;border-radius:50%;background:#888;animation:bb 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes bb{0%,60%,100%{transform:none}30%{transform:translateY(-5px)}}
+#chips{display:flex;gap:6px;overflow-x:auto;padding:8px 12px;border-top:1px solid #2a2a2a;scrollbar-width:none;flex-shrink:0}
+#chips::-webkit-scrollbar{display:none}
+#chips button{flex-shrink:0;background:transparent;border:1px solid #555;color:var(--wh);padding:8px 12px;font-size:12.5px;font-weight:600;cursor:pointer;white-space:nowrap}
+#chips button:hover{border-color:var(--acc);color:var(--acc)}
+.bin{display:flex;border-top:1px solid #2a2a2a;flex-shrink:0}
+.bin input{flex:1;background:var(--bk);border:0;color:var(--wh);padding:15px 14px;font-size:15px;outline:none;font-family:Inter}
+.bin button{background:var(--acc);border:0;width:56px;font-size:18px;cursor:pointer;font-weight:800}
+
+/* ============ OWNER DASHBOARD ============ */
+#owner{position:fixed;inset:0;z-index:100;background:#f4f4f1;color:#111;display:none;flex-direction:column;font-size:14px}
+#owner.open{display:flex}
+.otop{background:#0b0b0b;color:#fff;display:flex;align-items:center;gap:14px;padding:12px 20px;flex-wrap:wrap}
+.otop .disp{font-size:22px;flex:1}
+.otop button{background:#222;color:#fff;border:1px solid #444;padding:8px 14px;cursor:pointer;font-weight:600;font-size:13px}
+.otabs{display:flex;gap:0;background:#fff;border-bottom:1px solid #ddd;overflow-x:auto}
+.otabs button{background:none;border:0;padding:14px 18px;font-weight:700;font-size:13px;letter-spacing:.5px;cursor:pointer;color:#666;border-bottom:3px solid transparent;white-space:nowrap}
+.otabs button.on{color:#000;border-bottom-color:#000}
+.obody{flex:1;overflow-y:auto;padding:22px;max-width:1200px;width:100%;margin:0 auto}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:22px}
+.kp div{background:#fff;border:1px solid #e2e2de;padding:16px}
+.kp b{font-family:Anton,Impact;font-weight:400;font-size:34px;display:block}
+.kp span{font-size:12px;color:#666;text-transform:uppercase;letter-spacing:1px}
+.oh{font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:1.5px;margin:20px 0 10px;color:#444;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.tbl{width:100%;border-collapse:collapse;background:#fff;border:1px solid #e2e2de}
+.tbl th{text-align:left;font-size:11.5px;text-transform:uppercase;letter-spacing:1px;color:#666;padding:10px 12px;border-bottom:1px solid #e2e2de;background:#fafaf8}
+.tbl td{padding:10px 12px;border-bottom:1px solid #eee;vertical-align:middle}
+.pill{display:inline-block;padding:3px 9px;font-size:11.5px;font-weight:700;border-radius:20px}
+.p-act{background:#e3f7ea;color:#126b33}.p-due{background:#fff4d6;color:#7a5600}.p-grace{background:#ffe9d6;color:#8a3d00}
+.p-late{background:#ffe1df;color:#a3201a}.p-left{background:#eee;color:#555}.p-new{background:#e6efff;color:#1d4aa8}
+.ob{background:#111;color:#fff;border:0;padding:8px 12px;font-weight:700;font-size:12.5px;cursor:pointer}
+.ob.l{background:#fff;color:#111;border:1px solid #ccc}
+.ob.g{background:#25d366;color:#04361a}
+.ob.r{background:#fff;color:#a3201a;border:1px solid #e8b4b0}
+.ob:disabled{opacity:.4;cursor:default}
+.oform{background:#fff;border:1px solid #e2e2de;padding:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px 16px}
+.oform label{font-size:12px;font-weight:700;color:#555;display:flex;flex-direction:column;gap:5px}
+.oform input,.oform select,.oform textarea{border:1px solid #ccc;padding:9px 10px;font-size:14px;font-family:Inter;background:#fff;color:#111}
+.oform .full{grid-column:1/-1}
+.msgcard{background:#fff;border:1px solid #e2e2de;padding:14px 16px;margin-bottom:10px;display:flex;gap:16px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
+.msgcard .tx{flex:1;min-width:240px;white-space:pre-wrap;font-size:13.5px;color:#333}
+.msgcard .who{font-weight:800;margin-bottom:4px}
+.empty{background:#fff;border:1px dashed #ccc;padding:26px;text-align:center;color:#777}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:120;display:none;align-items:center;justify-content:center;padding:16px}
+.modal.open{display:flex}
+.modal .box{background:#fff;color:#111;width:min(720px,100%);max-height:92vh;overflow-y:auto}
+.modal .mh{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid #eee;font-weight:800}
+.modal .mf{display:flex;gap:10px;justify-content:flex-end;padding:14px 18px;border-top:1px solid #eee;flex-wrap:wrap}
+.toast{position:fixed;left:50%;bottom:30px;transform:translateX(-50%);background:#111;color:#fff;padding:12px 20px;z-index:200;font-weight:600;font-size:14px;display:none}
+
+@media(max-width:900px){
+  .links{display:none}.burger{display:block}
+  .links.show{display:flex;position:absolute;top:74px;left:0;right:0;flex-direction:column;background:var(--bk);padding:24px;gap:20px;border-bottom:1px solid var(--line)}
+  .progs{grid-template-columns:1fr}.facs{grid-template-columns:1fr 1fr}.trial,.about,.faq,.refer .grid{grid-template-columns:1fr}
+  .plans{grid-template-columns:1fr 1fr}
+  section{padding:80px 0}
+}
+@media(max-width:560px){
+  .plans{grid-template-columns:1fr}
+  #bot{right:0;left:0;bottom:0;width:100%;height:100%;max-height:none}
+  #botBtn{right:14px;bottom:14px}
+  .hero h1{font-size:62px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<nav id="nav"><div class="wrap">
+  <a href="#top" class="logo"><div class="mark">BE</div><div class="txt">Body Engineers<small>FIT CLUB · COIMBATORE</small></div></a>
+  <div class="links" id="links">
+    <a href="#programs">Programs</a><a href="#pricing">Pricing</a><a href="#trial">Free trial</a><a href="#refer">Refer</a><a href="#about">About</a><a href="#contact">Contact</a>
+    <a href="#" onclick="openBot('member');return false">Member login</a>
+  </div>
+  <button class="burger" onclick="document.getElementById('links').classList.toggle('show')">MENU</button>
+</div></nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero" id="top">
+  <div class="bg"><img class="bw" data-slot="hero" alt="Barbell in a gym" src="https://images.unsplash.com/photo-1646492169621-d8da8016354a?fm=jpg&q=70&w=2200&auto=format&fit=crop"></div>
+  <div class="shade"></div>
+  <div class="wrap">
+    <div class="label" style="margin-bottom:18px">Strength & fitness · Coimbatore</div>
+    <h1 class="disp"><span>Built.</span><span class="o">Not born.</span></h1>
+    <p>Real training, real coaches and a personal nutrition plan for every member, on Thudiyalur – Saravanampatti Road.</p>
+    <a class="rating" href="#" id="ratingLink" target="_blank"><b>★ 4.9</b> rated on Justdial · 120+ ratings</a>
+    <div class="row"><a class="btn" href="#" onclick="openBot('trial');return false">Book a free trial →</a><a class="btn ghost" href="#programs">Explore programs</a></div>
+  </div>
+</header>
+<div class="ticker"><div id="tick"></div></div>
+
+<!-- ================= PROGRAMS ================= -->
+<section id="programs"><div class="wrap">
+  <div class="shead rv"><h2 class="disp">Our programs</h2><p>Whatever your goal — losing fat, building muscle or just feeling stronger — there's a program and a coach for it.</p></div>
+  <div class="progs rv" id="progs"></div>
+</div></section>
+
+<section id="facilities" style="padding-top:0"><div class="wrap">
+  <div class="shead rv"><h2 class="disp">Facilities</h2><p>Everything you need under one air-conditioned roof.</p></div>
+  <div class="facs rv" id="facs"></div>
+</div></section>
+
+<!-- ================= TRIAL ================= -->
+<section id="trial" style="padding-top:20px"><div class="wrap trial">
+  <div class="rv">
+    <div class="label">Free trial</div>
+    <h2 class="disp" style="margin-top:14px">Your first<br>workout is<br>on us.</h2>
+    <p style="color:#c9c9c4">Come in, meet a coach and train for a day — no payment, no pressure.</p>
+    <ul>
+      <li><b>01</b><span>A full workout with a trainer</span></li>
+      <li><b>02</b><span>Body check: weight, BMI and goal setting</span></li>
+      <li><b>03</b><span>A sample nutrition plan to take home</span></li>
+    </ul>
+    <a class="btn" href="#" onclick="openBot('trial');return false">Book in 30 seconds →</a>
+  </div>
+  <div class="imgs4 rv">
+    <div><img class="bw" data-slot="t1" alt="Woman training" src="https://images.unsplash.com/photo-1649888216899-047093431441?fm=jpg&q=70&w=900&auto=format&fit=crop"></div>
+    <div><img class="bw" data-slot="t2" alt="Barbell and plates" src="https://images.unsplash.com/photo-1620188467120-5042ed1eb5da?fm=jpg&q=70&w=900&auto=format&fit=crop"></div>
+    <div><img class="bw" data-slot="t3" alt="Athlete training" src="https://images.unsplash.com/photo-1728486144466-2a9f151dfbaf?fm=jpg&q=70&w=900&auto=format&fit=crop"></div>
+    <div><img class="bw" data-slot="t4" alt="Training shoes" src="https://images.unsplash.com/photo-1597076545399-91a3ff0e71b3?fm=jpg&q=70&w=900&auto=format&fit=crop"></div>
+  </div>
+</div></section>
+
+<div class="divider"><img class="bw" data-slot="div" alt="Gym floor" src="https://images.unsplash.com/photo-1728486145245-d4cb0c9c3470?fm=jpg&q=70&w=2200&auto=format&fit=crop">
+  <div class="cap"><div class="wrap"><div class="disp">No shortcuts.</div></div></div></div>
+
+<!-- ================= PRICING ================= -->
+<section id="pricing"><div class="wrap">
+  <div class="shead rv"><h2 class="disp">Pricing</h2><p>Simple plans. Every plan includes a personal nutrition plan you can check anytime in our chat bot.</p></div>
+  <div class="plans rv" id="plans"></div>
+  <p class="note" id="pnote"></p>
+</div></section>
+
+<!-- ================= REFER ================= -->
+<section class="refer" id="refer"><div class="wrap grid">
+  <div class="rv">
+    <div class="label" style="color:#333">Refer a friend</div>
+    <h2 class="disp" style="margin-top:14px">Train together.<br>Save together.</h2>
+    <p id="referText"></p>
+    <a class="btn" href="#" onclick="openBot('refer');return false">Get my referral code →</a>
+  </div>
+  <div class="steps rv">
+    <div class="step"><b>1</b><span>Open the chat bot and log in with your phone and PIN</span></div>
+    <div class="step"><b>2</b><span>Share your code with a friend on WhatsApp</span></div>
+    <div class="step"><b>3</b><span id="step3"></span></div>
+  </div>
+</div></section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about"><div class="wrap about">
+  <div class="img rv"><img class="bw" data-slot="about" alt="Gym interior" src="https://images.unsplash.com/photo-1620188467120-5042ed1eb5da?fm=jpg&q=70&w=1200&auto=format&fit=crop"></div>
+  <div class="rv">
+    <div class="label">About us</div>
+    <h2 class="disp" style="margin-top:14px">Engineered<br>for results</h2>
+    <p>Body Engineers Fit Club is a fully air-conditioned strength and fitness gym on Thudiyalur – Saravanampatti Road, rated 4.9★ by its members. We believe every member deserves a coach who knows their name, a plan built for their body, and a place that pushes them a little further every day.</p>
+    <p>From first-timers to serious lifters, we train you with structure — and we track it.</p>
+    <div class="stats"><div><b id="s1">0</b><span>Justdial rating</span></div><div><b id="s2">0</b><span>Member ratings</span></div><div><b id="s3">0</b><span>Facilities</span></div></div>
+  </div>
+</div></section>
+
+<!-- ================= FAQ + CONTACT ================= -->
+<section id="contact" style="padding-top:20px"><div class="wrap faq">
+  <div class="rv">
+    <div class="label">FAQ</div>
+    <h2 class="disp" style="font-size:clamp(46px,6vw,84px);margin:14px 0 20px">Questions?</h2>
+    <details><summary>I've never been to a gym. Is that okay?</summary><p>Absolutely. Most of our members started as beginners. Your coach starts slow and teaches you every movement.</p></details>
+    <details><summary>How do I see my nutrition plan?</summary><p>Open the chat bot (button at the bottom right or scan the QR at the gym), tap "My nutrition plan", and log in with your phone number and the 4-digit PIN given when you joined.</p></details>
+    <details><summary>What happens if I pay late?</summary><p id="faqLate"></p></details>
+    <details><summary>Is there a ladies batch?</summary><p id="faqLadies"></p></details>
+    <details><summary>How does the referral discount work?</summary><p id="faqRef"></p></details>
+  </div>
+  <div class="contact rv">
+    <h3 class="disp">Visit us</h3>
+    <div class="row"><span>Address</span><span id="cAddr"></span></div>
+    <div class="row"><span>Mon – Sat</span><span id="cWk"></span></div>
+    <div class="row"><span>Sunday</span><span id="cSun"></span></div>
+    <div class="row"><span>Phone</span><span id="cPh"></span></div>
+    <div class="btns"><a class="btn" id="cWa" target="_blank">WhatsApp us</a><a class="btn ghost" id="cMap" target="_blank">Directions</a></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="disp big">Body Engineers</div>
+  <div class="cols">
+    <div>© <span id="yr"></span> Body Engineers Fit Club · Thudiyalur – Saravanampatti Rd, Coimbatore</div>
+    <div style="display:flex;gap:20px;flex-wrap:wrap"><a href="#programs">Programs</a><a href="#pricing">Pricing</a><a href="#refer">Refer</a><a href="#" onclick="ownerLogin();return false">Owner login</a></div>
+  </div>
+  <div class="credit">Photos: Benjamin Brunner, Ambitious Studio* | Rick Barrett, SUNDAY II SUNDAY, Eduardo Cano Photo Co. on Unsplash · Demo build — sample prices</div>
+</div></footer>
+
+<!-- ================= BOT ================= -->
+<button id="botBtn" onclick="toggleBot()"><span class="dot"></span><span id="botBtnTxt">Chat with us</span></button>
+<div id="bot">
+  <div class="bhead"><div class="mark">BE</div><div class="t"><b>Body Engineers Assistant</b><span id="bstat">● Online · replies instantly</span></div>
+    <button onclick="toggleLang()" id="langBtn">தமிழ்</button><button onclick="toggleBot()">✕</button></div>
+  <div id="msgs"></div>
+  <div id="chips"></div>
+  <div class="bin"><input id="bi" placeholder="Type a message…" autocomplete="off" onkeydown="if(event.key==='Enter')sendTyped()"><button onclick="sendTyped()">→</button></div>
+</div>
+
+<!-- ================= OWNER ================= -->
+<div id="owner">
+  <div class="otop"><div class="disp">Owner dashboard</div><span style="font-size:12px;color:#aaa" id="otoday"></span><button onclick="resetDemo()">Reset demo data</button><button onclick="closeOwner()">✕ Close</button></div>
+  <div class="otabs" id="otabs"></div>
+  <div class="obody" id="obody"></div>
+</div>
+<div class="modal" id="modal"><div class="box"><div class="mh"><span id="mt"></span><button class="ob l" onclick="closeModal()">✕</button></div><div id="mb"></div><div class="mf" id="mf"></div></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+/* =====================================================================
+   DATA LAYER — everything is saved in this browser (demo).
+   In the live version this moves to a small database (Cloudflare).
+   ===================================================================== */
+const KEY = "be_site_v2";
+const DAY = 86400000;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const rs = n => "₹" + Math.round(n).toLocaleString("en-IN");
+const today0 = () => { const d = new Date(); d.setHours(0,0,0,0); return d; };
+const iso = d => { const x = new Date(d); return x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0")+"-"+String(x.getDate()).padStart(2,"0"); };
+const addDays = (d, n) => { const x = new Date(d); x.setDate(x.getDate()+n); return x; };
+const fmt = d => new Date(d).toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"});
+const daysBetween = (a, b) => Math.round((new Date(b).setHours(0,0,0,0) - new Date(a).setHours(0,0,0,0)) / DAY);
+
+function seed(){
+  const t = today0();
+  const plan = (m) => ({m1:1,m3:3,m6:6,m12:12})[m];
+  const mk = (id,name,phone,pin,planId,expOffset,goal,extra={}) => {
+    const exp = addDays(t, expOffset);
+    const join = new Date(exp); join.setMonth(join.getMonth() - plan(planId));
+    return Object.assign({id,name,phone,pin,plan:planId,joinDate:iso(join),expiry:iso(exp),goal,status:"active",winback:false,consent:true,
+      code:(name.split(" ")[0].toUpperCase().slice(0,4)+pin.slice(0,2)),referredBy:null,credit:0,waiveLate:false,nutrition:null}, extra);
+  };
+  return {
+    settings:{
+      gymName:"Body Engineers Fit Club", area:"Saravanampatti, Coimbatore",
+      address:"Merkku Thottam, 396, Thudiyalur – Saravanampatti Rd, Coimbatore 641035", maps:"11.0810805,76.9927398", photos:{}, phone:"9000000000",
+      upi:"yourgym@upi", weekday:"5:00 AM – 10:00 PM", sunday:"6:00 AM – 12:00 PM",
+      ladies:"10:00 AM – 12:00 PM & 4:00 – 6:00 PM",
+      plans:[{id:"m1",name:"1 Month",price:1500},{id:"m3",name:"3 Months",price:4000},{id:"m6",name:"6 Months",price:7000},{id:"m12",name:"12 Months",price:12000}],
+      admission:500, pt:6000,
+      graceDays:5, lateFee:200,
+      refFriend:300, refReferrer:300,
+      ownerPass:"owner123"
+    },
+    members:[
+      mk("M1","Karthik R","9876543210","1234","m3",5,"Fat loss",{nutrition:{type:"form",calories:"1,900 kcal",protein:"120 g",
+        breakfast:"4 egg whites + 2 whole eggs, 1 cup oats with banana",midmorning:"1 apple + 10 almonds",
+        lunch:"1 cup rice, chicken curry (150 g), dal, salad",evening:"Black coffee + 1 cup sundal",
+        dinner:"2 chapati, paneer bhurji (100 g), vegetables",water:"3.5 litres",notes:"No sugar in tea/coffee. Cheat meal once a week.",updated:iso(addDays(t,-3))}}),
+      mk("M2","Priya S","9876500011","4321","m1",-2,"Toning"),
+      mk("M3","Arun Kumar","9876500022","5555","m6",-12,"Muscle gain"),
+      mk("M4","Deepa M","9876500033","2468","m3",40,"Weight loss",{referredBy:null}),
+      mk("M5","Vignesh P","9876500044","1357","m1",-45,"General fitness",{status:"left"})
+    ],
+    leads:[],
+    sent:{},        // memberId|type|expiry -> date sent
+    events:[]       // one-off messages (welcome, new plan, referral reward)
+  };
+}
+let DB;
+function load(){ try { DB = JSON.parse(localStorage.getItem(KEY)); } catch(e){ DB = null; } if(!DB || !DB.settings) DB = seed(); }
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(DB)); } catch(e){} }
+load();
+const S = () => DB.settings;
+const planOf = id => S().plans.find(p => p.id === id) || S().plans[0];
+const memberByPhone = ph => DB.members.find(m => m.phone === ph);
+const memberByCode = c => DB.members.find(m => m.code.toUpperCase() === String(c).trim().toUpperCase());
+
+/* member status: active / due (≤5 days) / grace (expired ≤ graceDays) / late (expired > graceDays) / left */
+function status(m){
+  if (m.status === "left") return {k:"left", label:"Left gym", cls:"p-left"};
+  const d = daysBetween(today0(), m.expiry);           // days until expiry (negative = expired)
+  if (d > 5) return {k:"active", label:"Active", cls:"p-act", d};
+  if (d >= 0) return {k:"due", label: d===0 ? "Due today" : `Due in ${d}d`, cls:"p-due", d};
+  if (-d <= S().graceDays) return {k:"grace", label:`Expired ${-d}d (grace)`, cls:"p-grace", d};
+  return {k:"late", label:`Late ${-d}d`, cls:"p-late", d};
+}
+function renewQuote(m, planId){
+  const p = planOf(planId || m.plan);
+  const st = status(m);
+  const late = (st.k === "late" && !m.waiveLate) ? S().lateFee : 0;
+  const credit = Math.min(m.credit || 0, p.price);
+  return {plan:p, late, credit, total: p.price + late - credit};
+}
+const upiLink = (amt, note) => `upi://pay?pa=${encodeURIComponent(S().upi)}&pn=${encodeURIComponent(S().gymName)}&am=${amt}&cu=INR&tn=${encodeURIComponent(note)}`;
+const waLink = (phone, text) => `https://wa.me/91${phone}?text=${encodeURIComponent(text)}`;
+const mapURL = () => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(S().maps || (S().gymName+" "+S().area));
+const botURL = () => location.href.split("#")[0] + "#bot";
+
+/* =====================================================================
+   WHATSAPP OUTBOX — messages the owner sends with one tap
+   ===================================================================== */
+function outbox(){
+  const list = [];
+  const g = S().gymName;
+  DB.members.forEach(m => {
+    if (!m.consent) return;
+    const st = status(m); const first = m.name.split(" ")[0];
+    const q = renewQuote(m);
+    let type = null, text = "";
+    if (st.k === "due" && st.d <= 5) {
+      type = st.d === 0 ? "due0" : "due5";
+      text = st.d === 0
+        ? `Hi ${first}, your ${q.plan.name} membership at ${g} ends today. Renew now to keep training without a break: ${botURL()} 💪`
+        : `Hi ${first}, a friendly reminder: your ${q.plan.name} membership at ${g} ends on ${fmt(m.expiry)} (in ${st.d} days). Renew anytime in our chat bot: ${botURL()}`;
+    } else if (st.k === "grace") {
+      type = "grace";
+      text = `Hi ${first}, your membership at ${g} expired on ${fmt(m.expiry)}. Renew within ${S().graceDays + st.d} day(s) to avoid the ${rs(S().lateFee)} late fee. Renew here: ${botURL()}`;
+    } else if (st.k === "late") {
+      type = "late";
+      text = `Hi ${first}, your membership at ${g} expired on ${fmt(m.expiry)}. A late fee of ${rs(q.late)} now applies — total to renew ${q.plan.name}: ${rs(q.total)}. Renew here: ${botURL()} or reply to talk to us.`;
+    } else if (st.k === "left" && m.winback) {
+      type = "winback";
+      text = `Hi ${first}, we miss you at ${g}! 💪 Come back this month and we'll waive the admission fee. Reply YES and we'll book your first session back.`;
+    }
+    if (type) {
+      const key = `${m.id}|${type}|${m.expiry}`;
+      list.push({key, m, type, text, sent: DB.sent[key]});
+    }
+  });
+  DB.events.forEach(e => {
+    const m = DB.members.find(x => x.id === e.mid); if (!m) return;
+    list.push({key:e.key, m, type:e.type, text:e.text, sent: DB.sent[e.key]});
+  });
+  const order = {late:0, grace:1, due0:2, due5:3, plan:4, paid:4, welcome:5, referral:6, winback:7};
+  return list.sort((a,b) => (!!a.sent - !!b.sent) || ((order[a.type]??9) - (order[b.type]??9)));
+}
+function addEvent(mid, type, text){
+  const key = `${mid}|${type}|${Date.now()}`;
+  DB.events.unshift({key, mid, type, text, at: new Date().toISOString()});
+  DB.events = DB.events.slice(0, 60);
+}
+
+/* =====================================================================
+   WEBSITE RENDER
+   ===================================================================== */
+function renderSite(){
+  const s = S();
+  const progs = [
+    ["Strength","Barbells, dumbbells and progressive programs to build real, lasting strength."],
+    ["Fat loss","Cardio + weights + a nutrition plan that fits Indian food habits."],
+    ["Muscle gain","Structured splits and protein targets for steady, visible gains."],
+    ["Yoga","Yoga classes for mobility, breathing and recovery — the perfect partner to lifting."],
+    ["Personal training",`One coach, one plan, weekly check-ins. ${rs(s.pt)}/month.`],
+    ["Ladies batch",`A dedicated women's batch: ${s.ladies}.`]
+  ];
+  const facs=[["❄️","Air conditioned"],["🏃","Cardio zone"],["🏋️","Free weights"],["⚙️","Weight machines"],["🧘","Yoga classes"],["👤","Personal training"],["🔐","Locker room"],["🅿️","Parking"],["📹","CCTV security"],["📶","Wi-Fi"]];
+  $("facs").innerHTML = facs.map(f=>`<div><i>${f[0]}</i><b>${f[1]}</b></div>`).join("");
+  document.querySelectorAll("img[data-slot]").forEach(im => { if(!im.dataset.def) im.dataset.def = im.src; im.src = (s.photos||{})[im.dataset.slot] || im.dataset.def; });
+  $("ratingLink").href = "https://www.justdial.com/Coimbatore/Gyms-in-Vilankurichi/nct-11575244/page-4";
+  $("progs").innerHTML = progs.map((p,i) => `<div class="prog" onclick="openBot('ask:${p[0]}')"><div><div class="n">0${i+1}</div><h3 class="disp">${p[0]}</h3><p>${p[1]}</p></div><div class="more">Ask the coach</div></div>`).join("");
+  $("plans").innerHTML = s.plans.map((p,i) => {
+    const per = Math.round(p.price / ({m1:1,m3:3,m6:6,m12:12}[p.id]||1));
+    const hot = p.id === "m6";
+    return `<div class="plan ${hot?"hot":""}">${hot?'<div class="tag">Most popular</div>':""}<h3 class="disp">${esc(p.name)}</h3>
+      <div class="price">${rs(p.price)}</div><div class="mutd">${rs(per)} / month</div>
+      <ul><li>Full gym access</li><li>Personal nutrition plan</li><li>Trainer guidance</li>${p.id!=="m1"?"<li>Progress check every month</li>":""}${p.id==="m12"?"<li>2 free PT sessions</li>":""}</ul>
+      <a class="btn" href="#" onclick="openBot('trial');return false">Try free →</a></div>`;
+  }).join("");
+  $("pnote").textContent = `One-time admission ${rs(s.admission)}. Personal training ${rs(s.pt)}/month. Late renewal: ${s.graceDays}-day grace period, then a ${rs(s.lateFee)} late fee. Sample prices for demo.`;
+  $("referText").textContent = `Bring a friend to the gym. Your friend gets ${rs(s.refFriend)} off joining, and you get ${rs(s.refReferrer)} off your next renewal when they join.`;
+  $("step3").textContent = `They join → they save ${rs(s.refFriend)}, you save ${rs(s.refReferrer)}`;
+  $("faqLate").textContent = `You get a ${s.graceDays}-day grace period after your membership ends. After that, a late fee of ${rs(s.lateFee)} is added when you renew. You'll get reminders before it happens.`;
+  $("faqLadies").textContent = `Yes — ${s.ladies}, with women coaches on request.`;
+  $("faqRef").textContent = `Log in to the chat bot to get your personal code. When a friend joins with it, they get ${rs(s.refFriend)} off and you get ${rs(s.refReferrer)} off your next renewal.`;
+  $("cAddr").textContent = s.address; $("cWk").textContent = s.weekday; $("cSun").textContent = s.sunday; $("cPh").textContent = "+91 " + s.phone;
+  $("cWa").href = waLink(s.phone, "Hi, I'd like to know more about the gym");
+  $("cMap").href = mapURL();
+  const words = ["Strength","Fat loss","Muscle","Discipline","Saravanampatti","No excuses","Coimbatore","Nutrition"];
+  const one = words.map((w,i) => `<span class="${i%2?"o":""}">${w}</span><span>✦</span>`).join("");
+  $("tick").innerHTML = one + one;
+  $("yr").textContent = new Date().getFullYear();
+}
+
+/* =====================================================================
+   CHAT BOT
+   ===================================================================== */
+let lang = "en", flow = null, fdata = {}, session = null;
+const T = (en, ta) => lang === "ta" ? ta : en;
+let q = Promise.resolve();
+function addMsg(html, who){ const d = document.createElement("div"); d.className = "m " + who; d.innerHTML = html; $("msgs").appendChild(d); $("msgs").scrollTop = 1e9; }
+function addCard(html){ const d = document.createElement("div"); d.className = "card"; d.innerHTML = html; $("msgs").appendChild(d); $("msgs").scrollTop = 1e9; }
+function say(parts){
+  parts = Array.isArray(parts) ? parts : [parts];
+  q = q.then(async () => {
+    for (const p of parts){
+      const t = document.createElement("div"); t.className = "typing"; t.innerHTML = "<i></i><i></i><i></i>"; $("msgs").appendChild(t); $("msgs").scrollTop = 1e9;
+      await new Promise(r => setTimeout(r, Math.min(1100, 380 + (typeof p === "string" ? p.length : 140) * 4)));
+      t.remove();
+      typeof p === "string" ? addMsg(p, "b") : addCard(p.card);
+    }
+  });
+  return q;
+}
+function chips(list){ $("chips").innerHTML = ""; list.forEach(([l, v]) => { const b = document.createElement("button"); b.textContent = l; b.onclick = () => userSays(v ?? l, l); $("chips").appendChild(b); }); }
+function menu(){
+  const base = [[T("🎁 Free trial","🎁 இலவச டிரையல்"),"trial"],[T("💰 Plans & fees","💰 கட்டணம்"),"fees"],[T("🥗 My nutrition plan","🥗 என் டயட் பிளான்"),"nutrition"],
+    [T("🔁 Renew / pay","🔁 புதுப்பி / பணம்"),"renew"],[T("🤝 Refer a friend","🤝 நண்பரை பரிந்துரை"),"refer"],[T("⏰ Timings","⏰ நேரம்"),"timings"],
+    [T("⚖️ BMI","⚖️ BMI"),"bmi"],[T("📍 Location","📍 இடம்"),"location"],[T("📞 Talk to trainer","📞 ட்ரைனர்"),"human"]];
+  if (session) base.unshift([T(`👤 ${session.name.split(" ")[0]} · My account`,`👤 ${session.name.split(" ")[0]} · கணக்கு`),"account"]);
+  chips(base);
+}
+let botStarted = false;
+function toggleBot(){ $("bot").classList.toggle("open"); $("botBtnTxt").textContent = $("bot").classList.contains("open") ? "Close" : "Chat with us"; if (!botStarted) startBot(); }
+function openBot(intent){
+  if (!$("bot").classList.contains("open")) toggleBot();
+  if (intent) setTimeout(() => {
+    if (intent.startsWith("ask:")) { const p = intent.slice(4); userSays("program:"+p, T(`Tell me about ${p}`,`${p} பற்றி சொல்லுங்கள்`)); }
+    else if (intent === "member") userSays("account", T("Member login","மெம்பர் லாகின்"));
+    else userSays(intent, {trial:T("Book a free trial","இலவச டிரையல்"), refer:T("Refer a friend","நண்பரை பரிந்துரை")}[intent] || intent);
+  }, botStarted ? 50 : 1600);
+}
+function startBot(){
+  botStarted = true;
+  const h = new Date().getHours();
+  const g = h < 12 ? T("Good morning","காலை வணக்கம்") : h < 17 ? T("Good afternoon","மதிய வணக்கம்") : T("Good evening","மாலை வணக்கம்");
+  say([T(`${g}! 👋 I'm the ${S().gymName} assistant.`, `${g}! 👋 நான் ${S().gymName} உதவியாளர்.`),
+       T("I can book your free trial, show fees, open your personal nutrition plan, help you renew, or give you a referral code. What would you like?",
+         "இலவச டிரையல் புக், கட்டணம், உங்கள் டயட் பிளான், புதுப்பித்தல், பரிந்துரை குறியீடு — எதில் உதவ வேண்டும்?")]).then(menu);
+}
+function toggleLang(){ lang = lang==="en"?"ta":"en"; $("langBtn").textContent = lang==="en"?"தமிழ்":"English"; $("bi").placeholder = T("Type a message…","செய்தி…"); flow=null; say(T("Switched to English.","தமிழுக்கு மாற்றப்பட்டது 🙏")).then(menu); }
+function sendTyped(){ const v = $("bi").value.trim(); if(!v) return; $("bi").value=""; userSays(v, v); }
+
+const INTENTS = [
+  ["trial",/trial|free|try|டிரையல்|இலவச|join|சேர/i],["fees",/fee|price|cost|rate|plan|package|evlo|evvalavu|கட்டண|விலை|எவ்வளவு/i],
+  ["nutrition",/nutri|diet|meal|food|plan paar|டயட்|உணவு/i],["renew",/renew|pay|expir|due|late|pudhu|புதுப்பி|பணம்/i],
+  ["refer",/refer|friend|code|discount|நண்பர்|பரிந்துரை/i],["timings",/time|timing|open|close|hour|eppo|நேரம்/i],
+  ["location",/where|location|address|map|enga|எங்கே|இடம்/i],["bmi",/bmi/i],["ladies",/lad(y|ies)|women|girl|பெண்/i],
+  ["human",/talk|call|human|trainer|owner|பேச/i],["account",/account|login|my membership|கணக்கு/i],
+  ["hi",/^(hi|hello|hey|vanakkam|வணக்கம்)/i],["thanks",/thank|nandri|நன்றி|^ok/i]
+];
+function detect(t){ for (const [k, re] of INTENTS) if (re.test(t)) return k; return null; }
+function userSays(value, shown){
+  addMsg(esc(shown), "u");
+  if (value === "menu") { flow = null; return say(T("Sure — what next?","சரி — அடுத்து?")).then(menu); }
+  if (flow) return flow(value);
+  if (String(value).startsWith("program:")) return programInfo(value.slice(8));
+  const intent = INTENTS.some(([k]) => k === value) ? value : detect(value);
+  route(intent, value);
+}
+function route(intent){
+  const map = {trial:startTrial, fees:showFees, nutrition:()=>needLogin(showNutrition), renew:()=>needLogin(startRenew), refer:()=>needLogin(showReferral),
+    timings:showTimings, location:showLocation, bmi:startBMI, ladies:showLadies, human:startHuman, account:()=>needLogin(showAccount),
+    hi:()=>say(T("Hi! 👋 How can I help?","வணக்கம்! 👋 என்ன உதவி?")).then(menu), thanks:()=>say(T("Anytime! 💪","எப்போதும்! 💪")).then(menu)};
+  if (map[intent]) return map[intent]();
+  if (session && /dosa|idli|rice|chapati|oats|egg|paneer|chicken|fruit|sweet|biryani|parotta|cheat|protein|water|coffee|tea/i.test(intent||"")) return;
+  return say(T("I didn't quite get that 🙂 Pick an option below, or ask about fees, timings, your nutrition plan, renewal or referrals.",
+               "புரியவில்லை 🙂 கீழே உள்ள ஒன்றைத் தேர்வு செய்யுங்கள்.")).then(menu);
+}
+const back = () => [T("☰ Menu","☰ மெனு"),"menu"];
+
+/* ---------- public info ---------- */
+function programInfo(p){
+  return say([T(`<b>${esc(p)}</b> — our coaches build your plan around your goal and current fitness, and your nutrition plan is matched to it.`,
+                `<b>${esc(p)}</b> — உங்கள் இலக்குக்கு ஏற்ப பயிற்சியும் டயட் பிளானும் தருவோம்.`),
+              T("The best way to start is a free trial session. Shall I book one?","இலவச டிரையலுடன் தொடங்கலாமா?")])
+    .then(()=>chips([[T("🎁 Book free trial","🎁 டிரையல் புக்"),"trial"],[T("💰 Fees","💰 கட்டணம்"),"fees"],back()]));
+}
+function showFees(){
+  const s = S();
+  const rows = s.plans.map(p => `<tr><td class="l">${p.name}</td><td>${rs(p.price)}</td></tr>`).join("");
+  return say([{card:`<div class="ch">Membership plans</div><table>${rows}<tr><td class="l">Personal training / month</td><td>${rs(s.pt)}</td></tr><tr><td class="l">Admission (one time)</td><td>${rs(s.admission)}</td></tr></table><div class="cf">Every plan includes a personal nutrition plan · sample prices</div>`},
+    T(`🤝 Got a referral code from a friend? You save <b>${rs(s.refFriend)}</b> when you join.`,`🤝 நண்பரின் குறியீடு இருந்தால் <b>${rs(s.refFriend)}</b> தள்ளுபடி.`)])
+    .then(()=>chips([[T("🎁 Free trial","🎁 டிரையல்"),"trial"],[T("🤝 How referral works","🤝 பரிந்துரை"),"refer"],back()]));
+}
+function showTimings(){
+  const s = S();
+  return say({card:`<div class="ch">Timings</div><table><tr><td class="l">Mon – Sat</td><td>${s.weekday}</td></tr><tr><td class="l">Sunday</td><td>${s.sunday}</td></tr><tr><td class="l">Ladies batch</td><td>${s.ladies}</td></tr></table>`}).then(menu);
+}
+function showLocation(){ const s = S(); return say(`📍 <b>${esc(s.gymName)}</b>\n${esc(s.address)}\n<a target="_blank" href="${mapURL()}">Open in Google Maps</a> · 📞 +91 ${s.phone}`).then(menu); }
+function showLadies(){ return say(T(`👩 Yes! Ladies batch: ${S().ladies}. Book a free trial?`,`👩 ஆம்! பெண்கள் பேட்ச்: ${S().ladies}.`)).then(()=>chips([[T("🎁 Free trial","🎁 டிரையல்"),"trial"],back()])); }
+
+/* ---------- free trial (with referral code) ---------- */
+function startTrial(){ fdata = {}; flow = trName; $("chips").innerHTML=""; return say(T("Great! 🎉 Your free trial includes a workout with a coach and a body check.\n\nWhat's your name?","அருமை! 🎉 உங்கள் பெயர்?")); }
+function trName(v){ fdata.name = v.slice(0,40); flow = trPhone; return say(T(`Nice to meet you, ${esc(fdata.name)}! 📱 Your mobile number?`,`வணக்கம் ${esc(fdata.name)}! 📱 மொபைல் எண்?`)); }
+function trPhone(v){ const d = v.replace(/\D/g,""); if (d.length<10) return say(T("Please send a valid 10-digit number 🙏","சரியான 10 இலக்க எண் 🙏")); fdata.phone = d.slice(-10); flow = trGoal;
+  return say(T("Your main goal? 🎯","உங்கள் இலக்கு? 🎯")).then(()=>chips([["Fat loss"],["Muscle gain"],["Toning"],["General fitness"]])); }
+function trGoal(v){ fdata.goal = v; flow = trRef;
+  return say(T("Do you have a referral code from a friend? Type it, or tap Skip.","நண்பரின் குறியீடு இருக்கிறதா? டைப் செய்யுங்கள் அல்லது Skip.")).then(()=>chips([[T("Skip","தவிர்"),"skip"]])); }
+function trRef(v){
+  if (v !== "skip") {
+    const r = memberByCode(v);
+    if (!r) return say(T("Hmm, that code doesn't match a member. Check it again, or tap Skip.","குறியீடு பொருந்தவில்லை. மீண்டும் முயற்சிக்கவும் அல்லது Skip.")).then(()=>chips([[T("Skip","தவிர்"),"skip"]]));
+    fdata.ref = r.code; fdata.refName = r.name;
+  }
+  flow = trSlot;
+  const days = [1,2,3].map(i => addDays(new Date(), i).toLocaleDateString("en-IN",{weekday:"short",day:"numeric",month:"short"}));
+  const pre = fdata.ref ? T(`✅ Code <b>${fdata.ref}</b> applied — you'll save <b>${rs(S().refFriend)}</b> when you join (referred by ${esc(fdata.refName.split(" ")[0])}).\n\n`,`✅ <b>${fdata.ref}</b> — சேரும்போது <b>${rs(S().refFriend)}</b> தள்ளுபடி.\n\n`) : "";
+  return say(pre + T("Pick a day and time 📅","நாள் & நேரம் 📅")).then(()=>chips([[`${days[0]} · 6 AM`],[`${days[0]} · 7 PM`],[`${days[1]} · 6 AM`],[`${days[1]} · 7 PM`],[`${days[2]} · 10 AM`]]));
+}
+function trSlot(v){
+  flow = null; fdata.slot = v;
+  DB.leads.unshift({id:"L"+Date.now(), name:fdata.name, phone:fdata.phone, goal:fdata.goal, slot:v, ref:fdata.ref||"", at:new Date().toISOString(), status:"Trial booked"});
+  save();
+  return say([T(`✅ <b>Booked!</b>\n👤 ${esc(fdata.name)}\n🎯 ${esc(fdata.goal)}\n📅 ${esc(v)}${fdata.ref?`\n🤝 Referral ${fdata.ref}: ${rs(S().refFriend)} off on joining`:""}`,
+                `✅ <b>புக் ஆனது!</b>\n👤 ${esc(fdata.name)}\n📅 ${esc(v)}`),
+              T("Bring comfortable clothes, shoes, a towel and water. We'll send you a reminder. See you! 💪","வசதியான உடை, ஷூ, டவல், தண்ணீர் கொண்டு வாருங்கள். சந்திப்போம்! 💪")]).then(menu);
+}
+
+/* ---------- member login (phone + PIN) ---------- */
+let afterLogin = null;
+function needLogin(fn){
+  if (session) return fn();
+  afterLogin = fn; flow = lgPhone; $("chips").innerHTML = "";
+  return say(T("For your privacy, please log in 🔐\nYour registered mobile number?","தனியுரிமைக்காக லாகின் செய்யவும் 🔐\nபதிவு செய்த மொபைல் எண்?"));
+}
+function lgPhone(v){
+  const d = v.replace(/\D/g,"").slice(-10); const m = memberByPhone(d);
+  if (!m) { flow = null; return say(T("I couldn't find a member with that number. If you're new, book a free trial! (Demo tip: try 9876543210)","அந்த எண் கிடைக்கவில்லை. (டெமோ: 9876543210)")).then(()=>chips([[T("🎁 Free trial","🎁 டிரையல்"),"trial"],[T("🔁 Try again","🔁 மீண்டும்"),"account"],back()])); }
+  fdata.lm = m; fdata.tries = 0; flow = lgPin;
+  return say(T("Enter your 4-digit PIN (given when you joined).","உங்கள் 4 இலக்க PIN?"));
+}
+function lgPin(v){
+  const m = fdata.lm;
+  if (v.replace(/\D/g,"") !== m.pin) {
+    if (++fdata.tries >= 3) { flow = null; return say(T("Too many wrong tries. Please ask at the front desk for your PIN.","பலமுறை தவறு. PIN-ஐ ரிசப்ஷனில் கேளுங்கள்.")).then(menu); }
+    return say(T("That PIN doesn't match. Try again. (Demo: 1234)","PIN தவறு. மீண்டும். (டெமோ: 1234)"));
+  }
+  session = m; flow = null;
+  const fn = afterLogin; afterLogin = null;
+  return say(T(`Welcome back, ${esc(m.name.split(" ")[0])}! 👋`,`மீண்டும் வருக, ${esc(m.name.split(" ")[0])}! 👋`)).then(() => fn ? fn() : showAccount());
+}
+function fresh(){ session = DB.members.find(x => x.id === session.id) || session; return session; }
+
+function showAccount(){
+  const m = fresh(); const st = status(m); const q = renewQuote(m);
+  if (m.status === "left") return say(T(`Hi ${esc(m.name.split(" ")[0])}, your membership is currently inactive. We'd love to have you back! Tap Renew to restart.`,"உங்கள் மெம்பர்ஷிப் செயலில் இல்லை. மீண்டும் வாருங்கள்!")).then(()=>chips([[T("🔁 Restart membership","🔁 மீண்டும் தொடங்கு"),"renew"],back()]));
+  return say({card:`<div class="ch">My membership</div><table>
+      <tr><td class="l">Name</td><td>${esc(m.name)}</td></tr><tr><td class="l">Plan</td><td>${q.plan.name}</td></tr>
+      <tr><td class="l">Valid till</td><td>${fmt(m.expiry)}</td></tr><tr><td class="l">Status</td><td>${st.label}</td></tr>
+      <tr><td class="l">Referral credit</td><td>${rs(m.credit||0)}</td></tr><tr><td class="l">My referral code</td><td>${m.code}</td></tr></table>`})
+    .then(()=>chips([[T("🥗 My nutrition plan","🥗 டயட் பிளான்"),"nutrition"],[T("🔁 Renew / pay","🔁 புதுப்பி"),"renew"],[T("🤝 Refer a friend","🤝 பரிந்துரை"),"refer"],[T("🚪 Log out","🚪 வெளியேறு"),"logout"],back()]));
+}
+
+/* ---------- nutrition plan ---------- */
+function showNutrition(){
+  const m = fresh(); const n = m.nutrition;
+  if (!n) return say(T("Your trainer hasn't uploaded your nutrition plan yet. I've let them know — you'll get a WhatsApp message when it's ready. 🥗","உங்கள் டயட் பிளான் இன்னும் பதிவேற்றப்படவில்லை. தயாரானதும் WhatsApp-இல் தெரிவிப்போம். 🥗")).then(menu);
+  let card;
+  if (n.type === "file") {
+    card = `<div class="ch">My nutrition plan</div>${n.fileType && n.fileType.startsWith("image") ? `<img src="${n.fileData}" alt="Nutrition plan">` : `<div class="cf"><a href="${n.fileData}" download="${esc(n.fileName)}" style="color:var(--acc)">⬇ Download ${esc(n.fileName)}</a></div>`}
+      ${n.notes?`<div class="cf">📝 ${esc(n.notes)}</div>`:""}<div class="cf">Updated ${fmt(n.updated)} · Follow your trainer's / doctor's advice</div>`;
+  } else {
+    const row = (k, l) => n[k] ? `<tr><td class="l" style="width:34%;color:var(--mut)">${l}</td><td class="l">${esc(n[k])}</td></tr>` : "";
+    card = `<div class="ch">My nutrition plan · ${esc(m.goal)}</div><table>
+      ${row("calories","Daily calories")}${row("protein","Protein")}${row("breakfast","Breakfast")}${row("midmorning","Mid-morning")}${row("lunch","Lunch")}
+      ${row("evening","Evening")}${row("dinner","Dinner")}${row("water","Water")}${row("notes","Coach's notes")}</table>
+      <div class="cf">Updated ${fmt(n.updated)} · Follow your trainer's / doctor's advice</div>`;
+  }
+  flow = null;
+  return say([{card}, T("You can ask me about your plan — e.g. “Can I eat dosa instead of oats?”","உங்கள் பிளான் பற்றி கேளுங்கள் — எ.கா. “ஓட்ஸுக்கு பதில் தோசை சாப்பிடலாமா?”")])
+    .then(()=>{ flow = askPlan; chips([["Can I eat dosa instead of oats?"],["What if I miss a meal?"],["Can I have a cheat meal?"],[T("Done","முடிந்தது"),"menu"]]); });
+}
+function askPlan(v){
+  if (v === "menu") { flow = null; return say(T("Sure!","சரி!")).then(menu); }
+  const s = v.toLowerCase();
+  const it = detect(v);
+  if (["trial","fees","renew","refer","timings","location","bmi","human","account","ladies"].includes(it) || ["trial","fees","renew","refer","timings","location","bmi","human","account","logout"].includes(v)) { flow = null; return route(it || v, v); }
+  let a;
+  if (/dosa|idli|idly|pongal|upma/.test(s)) a = "Yes — 2 dosa or 3 idli with sambar works as a swap for oats. Skip extra chutney oil and add 2 boiled eggs or a cup of sprouts for protein.";
+  else if (/rice|biryani|parotta|porotta/.test(s)) a = "Keep rice to 1 cup and fill half your plate with vegetables. Save biryani or parotta for your weekly cheat meal.";
+  else if (/miss|skip/.test(s)) a = "If you miss a meal, don't double the next one. Have a protein snack (sundal, eggs, curd, a handful of nuts) and continue as planned.";
+  else if (/cheat|sweet|dessert|pizza|burger/.test(s)) a = "One cheat meal a week is fine on your plan. Keep it to a single meal, not a whole day, and get back on track the next meal.";
+  else if (/protein|egg|paneer|chicken|whey/.test(s)) a = `Your daily protein target is ${fresh().nutrition?.protein || "set by your trainer"}. Good sources: eggs, chicken, fish, paneer, curd, dal, sundal and soya.`;
+  else if (/water/.test(s)) a = `Aim for ${fresh().nutrition?.water || "3 litres"} a day — more on workout days.`;
+  else if (/tea|coffee|sugar/.test(s)) a = "Tea or coffee is fine, 1–2 cups a day, without sugar. Black coffee before a workout is a good option.";
+  else if (/sugar|diabet|bp|pressure|thyroid|pcos|pregnan|medicine|tablet/.test(s)) a = "That's a health question — please check with your doctor and tell your trainer, so your plan can be adjusted safely.";
+  else a = "Good question! I'll pass it to your trainer, who'll reply on WhatsApp. For anything medical, please check with your doctor.";
+  return say("🥗 " + a);
+}
+
+/* ---------- renewal with late fee + referral credit ---------- */
+function startRenew(){
+  const m = fresh(); const st = status(m);
+  const pre = st.k === "late" && !m.waiveLate ? T(`⚠️ Your membership expired on ${fmt(m.expiry)}, more than ${S().graceDays} days ago, so a late fee of <b>${rs(S().lateFee)}</b> applies.`,`⚠️ தாமதக் கட்டணம் <b>${rs(S().lateFee)}</b> சேர்க்கப்படும்.`)
+    : st.k === "grace" ? T(`⏳ Your membership expired on ${fmt(m.expiry)}. Renew within ${S().graceDays + st.d} day(s) to avoid the ${rs(S().lateFee)} late fee.`,`⏳ ${S().graceDays + st.d} நாட்களுக்குள் புதுப்பித்தால் தாமதக் கட்டணம் இல்லை.`)
+    : T(`Your plan is valid till ${fmt(m.expiry)}. Pick a plan to renew:`,`உங்கள் பிளான் ${fmt(m.expiry)} வரை. புதுப்பிக்க பிளானைத் தேர்வு செய்யுங்கள்:`);
+  flow = rnPick;
+  return say(pre).then(()=>chips(S().plans.map(p => [`${p.name} · ${rs(p.price)}`, p.id]).concat([back()])));
+}
+function rnPick(v){
+  if (v === "menu") { flow = null; return say(T("Sure!","சரி!")).then(menu); }
+  const m = fresh(); const q = renewQuote(m, v); flow = null;
+  fdata.renew = {plan:q.plan.id, total:q.total};
+  return say([{card:`<div class="ch">Renewal bill</div><table><tr><td class="l">${q.plan.name} plan</td><td>${rs(q.plan.price)}</td></tr>
+      ${q.late?`<tr><td class="l">Late fee</td><td>+ ${rs(q.late)}</td></tr>`:""}${q.credit?`<tr><td class="l">Referral credit</td><td>− ${rs(q.credit)}</td></tr>`:""}
+      <tr><td class="l"><b>Total</b></td><td>${rs(q.total)}</td></tr></table>`},
+    T(`Pay by UPI: <a href="${upiLink(q.total, "Renewal "+m.name)}">Tap to pay ${rs(q.total)}</a> (opens GPay / PhonePe / Paytm on your phone).\nAfter paying, tap “I've paid” and the front desk will confirm.`,
+      `UPI மூலம் செலுத்த: <a href="${upiLink(q.total, "Renewal "+m.name)}">${rs(q.total)} செலுத்த தட்டவும்</a>. பின் “பணம் செலுத்தினேன்” தட்டவும்.`)])
+    .then(()=>chips([[T("✅ I've paid","✅ பணம் செலுத்தினேன்"),"paid"],back()])).then(()=>{ flow = rnPaid; });
+}
+function rnPaid(v){
+  flow = null;
+  if (v !== "paid") return userSays(v, v);
+  const m = fresh();
+  DB.leads.unshift({id:"L"+Date.now(), name:m.name, phone:m.phone, goal:"—", slot:`Renewal ${planOf(fdata.renew.plan).name} · ${rs(fdata.renew.total)}`, ref:"", at:new Date().toISOString(), status:"Payment to confirm", mid:m.id, plan:fdata.renew.plan});
+  save();
+  return say(T("Thanks! 🙌 The front desk will confirm your payment shortly, and your new validity date will show in My account.","நன்றி! 🙌 ரிசப்ஷன் விரைவில் உறுதி செய்யும்.")).then(menu);
+}
+
+/* ---------- referral ---------- */
+function showReferral(){
+  const m = fresh(); const s = S();
+  const shareText = `Hey! I train at ${s.gymName}, Thudiyalur – Saravanampatti Rd. Use my code ${m.code} to get ${rs(s.refFriend)} off when you join. Book a free trial here: ${botURL()}`;
+  const friends = DB.members.filter(x => x.referredBy === m.code);
+  return say([{card:`<div class="ch">My referral code</div><table><tr><td class="l">Your code</td><td style="font-size:20px">${m.code}</td></tr>
+      <tr><td class="l">Your friend gets</td><td>${rs(s.refFriend)} off joining</td></tr><tr><td class="l">You get</td><td>${rs(s.refReferrer)} off renewal</td></tr>
+      <tr><td class="l">Friends joined</td><td>${friends.length}</td></tr><tr><td class="l">Credit available</td><td>${rs(m.credit||0)}</td></tr></table>`},
+    T(`<a target="_blank" href="https://wa.me/?text=${encodeURIComponent(shareText)}">📤 Share on WhatsApp</a>\nYour credit is applied automatically when you renew.`,
+      `<a target="_blank" href="https://wa.me/?text=${encodeURIComponent(shareText)}">📤 WhatsApp-இல் பகிர</a>\nபுதுப்பிக்கும்போது தானாகக் கழிக்கப்படும்.`)]).then(menu);
+}
+
+/* ---------- BMI ---------- */
+function startBMI(){ fdata = {}; flow = bH; $("chips").innerHTML=""; return say(T("Your height in cm? (e.g. 170)","உயரம் செ.மீ? (எ.கா. 170)")); }
+function bH(v){ const h = parseFloat(v); if(!(h>100&&h<230)) return say(T("Please enter height in cm, e.g. 165","செ.மீ-இல், எ.கா. 165")); fdata.h=h; flow=bW; return say(T("Weight in kg?","எடை கிலோ?")); }
+function bW(v){ const w = parseFloat(v); if(!(w>25&&w<250)) return say(T("Please enter weight in kg, e.g. 72","கிலோவில், எ.கா. 72")); flow=null;
+  const b = w/Math.pow(fdata.h/100,2);
+  const c = b<18.5?T("Underweight","எடை குறைவு"):b<23?T("Healthy","ஆரோக்கியம்"):b<25?T("Overweight","அதிக எடை"):T("Obese range","உடல் பருமன்");
+  return say([{card:`<div class="ch">Your BMI</div><table><tr><td class="l">BMI</td><td>${b.toFixed(1)}</td></tr><tr><td class="l">Category (Asian scale)</td><td>${c}</td></tr></table><div class="cf">BMI is a rough guide — a coach can do a fuller body check.</div>`},
+    T("Want a free trial with a full body check?","முழு பரிசோதனையுடன் இலவச டிரையல்?")]).then(()=>chips([[T("🎁 Free trial","🎁 டிரையல்"),"trial"],back()])); }
+
+/* ---------- human handoff ---------- */
+function startHuman(){ flow = hMsg; $("chips").innerHTML=""; return say(T("Sure 👨‍🏫 Type your name, number and question in one message — a trainer will call you back.","பெயர், எண், கேள்வியை ஒரே செய்தியில் அனுப்பவும்.")); }
+function hMsg(v){ flow=null; const ph=(v.match(/\d{10}/)||[""])[0];
+  DB.leads.unshift({id:"L"+Date.now(), name:v.split(/[,\n]/)[0].slice(0,30), phone:ph, goal:"—", slot:v.slice(0,120), ref:"", at:new Date().toISOString(), status:"Callback"}); save();
+  return say(T("✅ Sent to the trainer. You'll get a call within 30 minutes during gym hours.","✅ ட்ரைனருக்கு அனுப்பப்பட்டது. 30 நிமிடத்தில் அழைப்பு வரும்.")).then(menu); }
+
+/* logout via chip */
+const _route = route;
+route = function(intent, raw){ if (raw === "logout" || intent === "logout") { session = null; return say(T("Logged out 👋","வெளியேறினீர்கள் 👋")).then(menu); } return _route(intent, raw); };
+
+/* =====================================================================
+   OWNER DASHBOARD
+   ===================================================================== */
+let otab = "overview";
+function ownerLogin(){
+  const p = prompt("Owner password (demo: owner123)");
+  if (p === null) return;
+  if (p !== S().ownerPass) return toast("Wrong password");
+  $("owner").classList.add("open"); document.body.style.overflow = "hidden"; renderOwner();
+}
+function closeOwner(){ $("owner").classList.remove("open"); document.body.style.overflow = ""; renderSite(); }
+function resetDemo(){ if (confirm("Reset all demo data?")) { DB = seed(); save(); renderOwner(); toast("Demo data reset"); } }
+function toast(t){ const e = $("toast"); e.textContent = t; e.style.display = "block"; clearTimeout(e._t); e._t = setTimeout(()=>e.style.display="none", 2200); }
+function renderOwner(){
+  $("otoday").textContent = new Date().toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long"});
+  const ob = outbox().filter(x => !x.sent).length;
+  const tabs = [["overview","Overview"],["members","Members"],["messages",`WhatsApp messages (${ob})`],["leads",`Leads & payments (${DB.leads.filter(l=>!l.done).length})`],["settings","Settings"]];
+  $("otabs").innerHTML = tabs.map(([k,l]) => `<button class="${otab===k?"on":""}" onclick="otab='${k}';renderOwner()">${l}</button>`).join("");
+  ({overview:oOverview, members:oMembers, messages:oMessages, leads:oLeads, settings:oSettings})[otab]();
+}
+function oOverview(){
+  const ms = DB.members.map(m => [m, status(m)]);
+  const c = k => ms.filter(([,s]) => s.k === k).length;
+  const dueSoon = ms.filter(([,s]) => s.k === "due" || s.k === "grace" || s.k === "late");
+  $("obody").innerHTML = `
+    <div class="kp"><div><b>${c("active")+c("due")}</b><span>Active members</span></div><div><b>${c("due")}</b><span>Due in 5 days</span></div>
+      <div><b>${c("grace")}</b><span>In grace period</span></div><div><b>${c("late")}</b><span>Late (fee applies)</span></div>
+      <div><b>${c("left")}</b><span>Left the gym</span></div><div><b>${DB.leads.filter(l=>l.status==="Trial booked"&&!l.done).length}</b><span>New trial leads</span></div></div>
+    <div class="oh">Needs attention today</div>
+    ${dueSoon.length ? `<table class="tbl"><tr><th>Member</th><th>Plan</th><th>Expiry</th><th>Status</th><th>Renewal amount</th></tr>
+      ${dueSoon.map(([m,s]) => { const q = renewQuote(m); return `<tr><td><b>${esc(m.name)}</b><br><span style="color:#777">${m.phone}</span></td><td>${q.plan.name}</td><td>${fmt(m.expiry)}</td><td><span class="pill ${s.cls}">${s.label}</span></td><td>${rs(q.total)}${q.late?` <span style="color:#a3201a;font-size:12px">(incl. ${rs(q.late)} late fee)</span>`:""}</td></tr>`; }).join("")}</table>`
+      : `<div class="empty">Nobody is due. 🎉</div>`}
+    <div class="oh">How it works</div>
+    <div class="empty" style="text-align:left;line-height:1.7">• Reminders are prepared automatically every day in <b>WhatsApp messages</b> — tap Send and WhatsApp opens with the message typed.<br>
+    • After the grace period (${S().graceDays} days), the late fee (${rs(S().lateFee)}) is added to the renewal bill automatically. You can waive it per member.<br>
+    • Mark a member as <b>Left the gym</b> to stop all reminders. Turn on <b>Win-back</b> only if you approve sending them a “we miss you” message.<br>
+    • When a referred friend joins, the referrer gets ${rs(S().refReferrer)} credit automatically.</div>`;
+}
+function oMembers(){
+  const rows = DB.members.map(m => { const s = status(m); return `<tr>
+    <td><b>${esc(m.name)}</b><br><span style="color:#777">${m.phone} · PIN ${m.pin}</span></td>
+    <td>${planOf(m.plan).name}<br><span style="color:#777">till ${fmt(m.expiry)}</span></td>
+    <td><span class="pill ${s.cls}">${s.label}</span>${m.waiveLate?'<br><span style="font-size:11px;color:#126b33">late fee waived</span>':""}${m.status==="left"&&m.winback?'<br><span style="font-size:11px;color:#1d4aa8">win-back on</span>':""}</td>
+    <td>${m.nutrition?`✅ ${m.nutrition.type==="file"?"File":"Plan"} · ${fmt(m.nutrition.updated)}`:'<span style="color:#a3201a">Not uploaded</span>'}</td>
+    <td>${m.code}${m.credit?`<br><span style="color:#126b33;font-size:12px">${rs(m.credit)} credit</span>`:""}${m.referredBy?`<br><span style="color:#777;font-size:12px">via ${m.referredBy}</span>`:""}</td>
+    <td style="white-space:nowrap"><button class="ob" onclick="editMember('${m.id}')">Edit</button> <button class="ob l" onclick="editNutrition('${m.id}')">🥗 Plan</button></td></tr>`; }).join("");
+  $("obody").innerHTML = `<div class="oh">Members (${DB.members.length}) <button class="ob" onclick="editMember()">+ Add member</button></div>
+    <div style="overflow-x:auto"><table class="tbl"><tr><th>Member</th><th>Plan</th><th>Status</th><th>Nutrition plan</th><th>Referral</th><th></th></tr>${rows}</table></div>`;
+}
+function field(id, label, val, type="text", extra=""){ return `<label>${label}<input id="${id}" type="${type}" value="${esc(val)}" ${extra}></label>`; }
+function editMember(id){
+  const m = id ? DB.members.find(x => x.id === id) : {name:"",phone:"",pin:String(Math.floor(1000+Math.random()*9000)),plan:"m3",joinDate:iso(today0()),expiry:"",goal:"",status:"active",winback:false,consent:true,code:"",referredBy:"",credit:0,waiveLate:false};
+  $("mt").textContent = id ? "Edit member" : "Add member";
+  $("mb").innerHTML = `<div class="oform">
+    ${field("f_name","Name",m.name)}${field("f_phone","Mobile (10 digits)",m.phone,"tel")}${field("f_pin","4-digit PIN",m.pin)}
+    <label>Plan<select id="f_plan">${S().plans.map(p=>`<option value="${p.id}" ${p.id===m.plan?"selected":""}>${p.name} · ${rs(p.price)}</option>`).join("")}</select></label>
+    ${field("f_join","Start date",m.joinDate,"date")}${field("f_exp","Expiry date (auto if blank)",m.expiry,"date")}
+    ${field("f_goal","Goal",m.goal)}${field("f_ref","Referred by (code)",m.referredBy||"")}${field("f_credit","Referral credit (₹)",m.credit||0,"number")}
+    <label>Status<select id="f_status"><option value="active" ${m.status!=="left"?"selected":""}>Active member</option><option value="left" ${m.status==="left"?"selected":""}>Left the gym — stop reminders</option></select></label>
+    <label style="flex-direction:row;align-items:center;gap:8px"><input type="checkbox" id="f_wb" ${m.winback?"checked":""}> Approve win-back message (only if left)</label>
+    <label style="flex-direction:row;align-items:center;gap:8px"><input type="checkbox" id="f_waive" ${m.waiveLate?"checked":""}> Waive late fee</label>
+    <label style="flex-direction:row;align-items:center;gap:8px" class="full"><input type="checkbox" id="f_consent" ${m.consent?"checked":""}> Member agreed to receive WhatsApp reminders</label>
+  </div>`;
+  $("mf").innerHTML = `${id?`<button class="ob r" onclick="deleteMember('${id}')">Delete</button>`:""}<button class="ob l" onclick="closeModal()">Cancel</button><button class="ob" onclick="saveMember('${id||""}')">Save</button>`;
+  $("modal").classList.add("open");
+}
+function saveMember(id){
+  const v = k => $(k).value.trim();
+  const phone = v("f_phone").replace(/\D/g,"").slice(-10);
+  if (!v("f_name") || phone.length !== 10) return toast("Enter a name and a 10-digit number");
+  if (!/^\d{4}$/.test(v("f_pin"))) return toast("PIN must be 4 digits");
+  if (DB.members.some(x => x.phone === phone && x.id !== id)) return toast("That number is already a member");
+  const plan = v("f_plan"); const months = {m1:1,m3:3,m6:6,m12:12}[plan];
+  let exp = v("f_exp"); if (!exp) { const d = new Date(v("f_join")||iso(today0())); d.setMonth(d.getMonth()+months); exp = iso(d); }
+  const isNew = !id;
+  const m = isNew ? {id:"M"+Date.now(), nutrition:null} : DB.members.find(x => x.id === id);
+  const wasRef = m.referredBy;
+  Object.assign(m, {name:v("f_name"), phone, pin:v("f_pin"), plan, joinDate:v("f_join"), expiry:exp, goal:v("f_goal"), referredBy:v("f_ref").toUpperCase()||null,
+    credit:+v("f_credit")||0, status:v("f_status"), winback:$("f_wb").checked && v("f_status")==="left", waiveLate:$("f_waive").checked, consent:$("f_consent").checked});
+  if (!m.code) m.code = m.name.replace(/[^A-Za-z]/g,"").toUpperCase().slice(0,4) + m.pin.slice(0,2);
+  if (isNew) {
+    DB.members.push(m);
+    addEvent(m.id, "welcome", `Welcome to ${S().gymName}, ${m.name.split(" ")[0]}! 💪\nYour member PIN is ${m.pin}. Use it with your phone number to see your nutrition plan, membership and referral code here: ${botURL()}`);
+  }
+  if (m.referredBy && m.referredBy !== wasRef) {
+    const r = memberByCode(m.referredBy);
+    if (r && r.id !== m.id) {
+      r.credit = (r.credit||0) + S().refReferrer;
+      addEvent(r.id, "referral", `Hi ${r.name.split(" ")[0]}, your friend ${m.name.split(" ")[0]} just joined ${S().gymName} with your code! 🎉 ${rs(S().refReferrer)} has been added to your account and will come off your next renewal.`);
+    }
+  }
+  save(); closeModal(); renderOwner(); toast(isNew ? "Member added — welcome message ready" : "Saved");
+}
+function deleteMember(id){ if (!confirm("Delete this member?")) return; DB.members = DB.members.filter(x => x.id !== id); save(); closeModal(); renderOwner(); }
+function editNutrition(id){
+  const m = DB.members.find(x => x.id === id); const n = m.nutrition && m.nutrition.type === "form" ? m.nutrition : {};
+  $("mt").textContent = `Nutrition plan — ${m.name}`;
+  const ta = (k, l, ph) => `<label class="full">${l}<textarea id="n_${k}" rows="2" placeholder="${ph}">${esc(n[k]||"")}</textarea></label>`;
+  $("mb").innerHTML = `<div class="oform">
+    <div class="full" style="font-size:13px;color:#555">Fill the form <b>or</b> upload a photo/PDF of the plan you already write. The member sees it instantly in the chat bot, and a WhatsApp message is prepared for them.</div>
+    ${field("n_calories","Daily calories",n.calories||"")}${field("n_protein","Protein target",n.protein||"")}
+    ${ta("breakfast","Breakfast","e.g. 2 eggs + 1 cup oats")}${ta("midmorning","Mid-morning","e.g. 1 fruit + nuts")}${ta("lunch","Lunch","e.g. 1 cup rice, dal, chicken 150 g, salad")}
+    ${ta("evening","Evening","e.g. sundal + black coffee")}${ta("dinner","Dinner","e.g. 2 chapati + paneer")}${field("n_water","Water",n.water||"3 litres")}
+    ${ta("notes","Coach's notes","e.g. No sugar. One cheat meal a week.")}
+    <label class="full">Or upload plan (photo or PDF)<input type="file" id="n_file" accept="image/*,application/pdf"></label>
+  </div>`;
+  $("mf").innerHTML = `<button class="ob l" onclick="closeModal()">Cancel</button><button class="ob" onclick="saveNutrition('${id}')">Save & notify member</button>`;
+  $("modal").classList.add("open");
+}
+function saveNutrition(id){
+  const m = DB.members.find(x => x.id === id);
+  const f = $("n_file").files[0];
+  const done = () => {
+    addEvent(m.id, "plan", `Hi ${m.name.split(" ")[0]}, your new nutrition plan from ${S().gymName} is ready 🥗\nOpen the chat bot, tap “My nutrition plan” and log in with your phone + PIN: ${botURL()}`);
+    save(); closeModal(); renderOwner(); toast("Plan saved — WhatsApp message ready");
+  };
+  if (f) {
+    if (f.size > 1.5e6) return toast("File too big for the demo (max 1.5 MB)");
+    const r = new FileReader();
+    r.onload = () => { m.nutrition = {type:"file", fileData:r.result, fileName:f.name, fileType:f.type, notes:$("n_notes").value.trim(), updated:iso(new Date())}; done(); };
+    r.readAsDataURL(f);
+  } else {
+    const g = k => $("n_"+k).value.trim();
+    if (!g("breakfast") && !g("lunch") && !g("dinner")) return toast("Fill at least one meal, or upload a file");
+    m.nutrition = {type:"form", calories:g("calories"), protein:g("protein"), breakfast:g("breakfast"), midmorning:g("midmorning"), lunch:g("lunch"),
+      evening:g("evening"), dinner:g("dinner"), water:g("water"), notes:g("notes"), updated:iso(new Date())};
+    done();
+  }
+}
+function closeModal(){ $("modal").classList.remove("open"); }
+function oMessages(){
+  const list = outbox();
+  const lbl = {due5:["Reminder · 5 days","p-due"],due0:["Due today","p-due"],grace:["Grace period","p-grace"],late:["Late fee","p-late"],winback:["Win-back (approved)","p-new"],plan:["New nutrition plan","p-act"],paid:["Payment received","p-act"],welcome:["Welcome","p-act"],referral:["Referral reward","p-act"]};
+  $("obody").innerHTML = `<div class="oh">WhatsApp messages to send <span style="font-weight:500;text-transform:none;letter-spacing:0;color:#777">Tap Send → WhatsApp opens with the message typed → press send</span></div>
+    ${list.length ? list.map(x => `<div class="msgcard" style="${x.sent?"opacity:.5":""}"><div class="tx"><div class="who">${esc(x.m.name)} · ${x.m.phone} <span class="pill ${lbl[x.type][1]}">${lbl[x.type][0]}</span></div>${esc(x.text)}</div>
+      <div style="display:flex;flex-direction:column;gap:6px">${x.sent?`<span style="font-size:12px;color:#126b33;font-weight:700">✓ Sent ${fmt(x.sent)}</span>`:
+        `<a class="ob g" style="text-decoration:none;text-align:center" target="_blank" href="${waLink(x.m.phone, x.text)}" onclick="markSent('${x.key}')">Send on WhatsApp</a><button class="ob l" onclick="markSent('${x.key}')">Mark as sent</button>`}</div></div>`).join("")
+      : `<div class="empty">No messages to send today. 🎉</div>`}
+    <div class="empty" style="margin-top:14px;text-align:left">Members marked <b>Left the gym</b> get no reminders. They only get a win-back message if you approve it in their member settings. Members who didn't agree to WhatsApp reminders are skipped.</div>`;
+}
+function markSent(key){ DB.sent[key] = iso(new Date()); save(); setTimeout(renderOwner, 300); }
+function oLeads(){
+  $("obody").innerHTML = `<div class="oh">Leads, callbacks & payments to confirm</div>
+    ${DB.leads.length ? `<div style="overflow-x:auto"><table class="tbl"><tr><th>When</th><th>Name</th><th>Type</th><th>Details</th><th>Referral</th><th></th></tr>
+      ${DB.leads.map(l => `<tr style="${l.done?"opacity:.45":""}"><td>${new Date(l.at).toLocaleString("en-IN",{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"})}</td>
+        <td><b>${esc(l.name)}</b><br>${l.phone?`<a href="${waLink(l.phone,"Hi "+l.name.split(" ")[0]+", this is "+S().gymName+".")}" target="_blank">${l.phone}</a>`:""}</td>
+        <td><span class="pill ${l.status==="Trial booked"?"p-new":l.status==="Callback"?"p-due":"p-act"}">${l.status}</span></td><td>${esc(l.slot)}${l.goal&&l.goal!=="—"?"<br>🎯 "+esc(l.goal):""}</td>
+        <td>${l.ref?`${l.ref} · ${rs(S().refFriend)} off`:"—"}</td>
+        <td style="white-space:nowrap">${l.done?"Done":l.status==="Trial booked"?`<button class="ob" onclick="convertLead('${l.id}')">Joined → add member</button>`:
+          l.status==="Payment to confirm"?`<button class="ob" onclick="confirmPay('${l.id}')">Confirm payment</button>`:`<button class="ob l" onclick="doneLead('${l.id}')">Mark done</button>`}</td></tr>`).join("")}</table></div>`
+      : `<div class="empty">No leads yet. Book a free trial in the chat bot (bottom right of the website) — it appears here instantly.</div>`}`;
+}
+function doneLead(id){ const l = DB.leads.find(x => x.id === id); l.done = true; save(); renderOwner(); }
+function convertLead(id){
+  const l = DB.leads.find(x => x.id === id);
+  editMember();
+  $("f_name").value = l.name; $("f_phone").value = l.phone; $("f_goal").value = l.goal; $("f_ref").value = l.ref || "";
+  const s = $("mf").querySelector(".ob:last-child"); s.onclick = () => { saveMember(""); if (DB.members.some(m => m.phone === l.phone)) { l.done = true; save(); renderOwner(); } };
+  if (l.ref) toast(`Collect ${rs(S().refFriend)} less on joining (referral ${l.ref})`);
+}
+function confirmPay(id){
+  const l = DB.leads.find(x => x.id === id); const m = DB.members.find(x => x.id === l.mid); if (!m) return doneLead(id);
+  const months = {m1:1,m3:3,m6:6,m12:12}[l.plan];
+  const start = new Date(m.expiry) > today0() ? new Date(m.expiry) : today0();
+  start.setMonth(start.getMonth() + months);
+  const usedCredit = Math.min(m.credit||0, planOf(l.plan).price);
+  Object.assign(m, {plan:l.plan, expiry:iso(start), status:"active", winback:false, waiveLate:false, credit:(m.credit||0)-usedCredit});
+  l.done = true;
+  addEvent(m.id, "paid", `Thanks ${m.name.split(" ")[0]}! ✅ Payment received. Your ${planOf(l.plan).name} membership at ${S().gymName} is now valid till ${fmt(m.expiry)}. Keep going! 💪`);
+  save(); renderOwner(); toast("Payment confirmed — membership extended");
+}
+function oSettings(){
+  const s = S();
+  $("obody").innerHTML = `<div class="oh">Gym details</div><div class="oform">
+      ${field("s_gymName","Gym name",s.gymName)}${field("s_area","Area",s.area)}${field("s_address","Full address",s.address)}${field("s_phone","WhatsApp number (10 digits)",s.phone)}
+      ${field("s_maps","Google Maps location (lat,long or place name)",s.maps||"")}${field("s_upi","UPI ID for payments",s.upi)}${field("s_weekday","Mon–Sat timings",s.weekday)}${field("s_sunday","Sunday timings",s.sunday)}${field("s_ladies","Ladies batch",s.ladies)}</div>
+    <div class="oh">Website photos <span style="font-weight:500;text-transform:none;letter-spacing:0;color:#777">Take photos at the gym on your phone and upload — they turn black & white automatically</span></div>
+    <div class="phgrid">${[["hero","Main banner"],["t1","Trial photo 1"],["t2","Trial photo 2"],["t3","Trial photo 3"],["t4","Trial photo 4"],["div","Wide gym photo"],["about","About us photo"]].map(([k,l]) => {
+      const def = document.querySelector(`img[data-slot="${k}"]`).dataset.def;
+      return `<div>${l}<img src="${(s.photos||{})[k]||def}"><label>Upload<input type="file" accept="image/*" onchange="setPhoto('${k}',this)"></label>${(s.photos||{})[k]?`<a href="#" onclick="setPhoto('${k}',null);return false" style="color:#a3201a">Reset</a>`:""}</div>`; }).join("")}</div>
+    <div class="oh">Prices</div><div class="oform">
+      ${s.plans.map((p,i) => field("s_p"+i, p.name+" (₹)", p.price, "number")).join("")}${field("s_admission","Admission (₹)",s.admission,"number")}${field("s_pt","Personal training / month (₹)",s.pt,"number")}</div>
+    <div class="oh">Late fee & referral rules</div><div class="oform">
+      ${field("s_grace","Grace period (days)",s.graceDays,"number")}${field("s_late","Late fee after grace (₹)",s.lateFee,"number")}
+      ${field("s_refF","Friend's discount on joining (₹)",s.refFriend,"number")}${field("s_refR","Referrer's credit per friend (₹)",s.refReferrer,"number")}
+      ${field("s_pass","Owner password",s.ownerPass)}</div>
+    <div style="margin-top:16px;text-align:right"><button class="ob" onclick="saveSettings()">Save settings</button></div>`;
+}
+function setPhoto(k, input){
+  const s = S(); s.photos = s.photos || {};
+  if (!input) { delete s.photos[k]; save(); renderSite(); oSettings(); return; }
+  const f = input.files[0]; if (!f) return;
+  const r = new FileReader();
+  r.onload = () => { const im = new Image(); im.onload = () => {
+    const W = k==="hero"||k==="div" ? 1800 : 1000, sc = Math.min(1, W/im.width);
+    const c = document.createElement("canvas"); c.width = im.width*sc; c.height = im.height*sc;
+    c.getContext("2d").drawImage(im,0,0,c.width,c.height);
+    s.photos[k] = c.toDataURL("image/jpeg", .72);
+    try { localStorage.setItem(KEY, JSON.stringify(DB)); } catch(e) { delete s.photos[k]; return toast("Storage full — try a smaller photo"); }
+    renderSite(); oSettings(); toast("Photo updated");
+  }; im.src = r.result; };
+  r.readAsDataURL(f);
+}
+function saveSettings(){
+  const s = S(); const v = k => $(k).value.trim();
+  Object.assign(s, {gymName:v("s_gymName"), area:v("s_area"), address:v("s_address"), phone:v("s_phone").replace(/\D/g,"").slice(-10), upi:v("s_upi"), maps:v("s_maps"),
+    weekday:v("s_weekday"), sunday:v("s_sunday"), ladies:v("s_ladies"), admission:+v("s_admission"), pt:+v("s_pt"),
+    graceDays:+v("s_grace"), lateFee:+v("s_late"), refFriend:+v("s_refF"), refReferrer:+v("s_refR"), ownerPass:v("s_pass")||"owner123"});
+  s.plans.forEach((p,i) => p.price = +v("s_p"+i) || p.price);
+  save(); renderSite(); toast("Settings saved");
+}
+
+/* =====================================================================
+   START
+   ===================================================================== */
+renderSite();
+window.addEventListener("scroll", () => $("nav").classList.toggle("solid", scrollY > 40));
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), {threshold:.12});
+document.querySelectorAll(".rv").forEach(el => io.observe(el));
+const sio = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; sio.disconnect();
+  [["s1",49],["s2",120],["s3",10]].forEach(([id,to]) => { let n=0; const st=Math.max(1,Math.ceil(to/40)); const t=setInterval(()=>{ n=Math.min(to,n+st); $(id).textContent = id==="s1" ? (n/10).toFixed(1)+"★" : n+(id==="s2"?"+":""); if(n>=to) clearInterval(t); },30); }); }), {threshold:.4});
+sio.observe($("s1"));
+document.querySelectorAll("#links a").forEach(a => a.addEventListener("click", () => $("links").classList.remove("show")));
+if (location.hash === "#bot") setTimeout(() => openBot(), 400);
+</script>
+</body>
+</html>
